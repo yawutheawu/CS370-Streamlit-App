@@ -1,0 +1,5 @@
+{
+  "best_model": "Random Forest",
+  "genre_rule_cutoff": 0.11025033161177433,
+  "test_popular_share": 0.1086421135116982
+}
